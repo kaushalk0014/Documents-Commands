@@ -1,0 +1,17 @@
+Step 1.	 D:\Student-Backend-UI\Student-Service-API>docker build -t student-service-api .
+
+Step 2.		D:\Student-Backend-UI\Student-Service-API>docker images
+	
+		D:\Student-Backend-UI\Student-Service-API>docker images																																	i Info →   U  In Use
+		
+		IMAGE                             ID             DISK USAGE   CONTENT SIZE   EXTRA
+		student-service-api:0.1.RELEASE   56eb937732e6        785MB          262MB    U
+		student-service-api:latest        f97ae3cf1b14        785MB          262MB
+	
+Step 3.		D:\Student-Backend-UI\Student-Service-API>docker rum -p 8080:8080 student-service-api
+	here "student-service-api" is a docker image name
+
+Step 4.		D:\Student-Backend-UI\Student-Service-API>docker run -p 8080:8080 student-service-api
+			here mapping port 8080:8080
+			here 8080 is a app port number and again 8080 is expositing port to access application
+			
